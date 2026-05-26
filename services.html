@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>City Central Library | Services</title>
+  <style>
+   
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f4;
+      color: #333;
+    }
+
+    header {
+        background-image: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.5)), url("image/read book 1.jpg");
+            background-size: cover;
+            background-position: center;
+
+            color: white;
+            text-align: center;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+            padding: 60px;
+            color: white;
+            font-family: 'Segoe UI',Tahoma,Geneva,Verdana,Sains-serif;
+    }
+    header h1 {
+            position: relative; 
+            z-index: 1; 
+            font-size: 3.5em; 
+            margin-bottom: 0.1em;
+            letter-spacing: 3px;
+            border-bottom: 3px solid #ff9900;
+            display: inline-block;
+            padding-bottom: 5px;
+            animation: fadeInDown 1.5s ease-out;
+        }
+        header p {
+            position: relative; 
+            z-index: 1; 
+            font-size: 1.4em;
+            font-style: italic;
+            opacity: 0.9;
+            margin-top: 10px;
+            animation: fadeInUp 1.5s ease-out;
+        }
+        header h1, header p {
+            text-shadow: 2px 2px 6px rgba(0, 0, 0, 1);
+        }
+        @keyframes fadeInDown {
+            0% { opacity: 0; transform: translateY(-30px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes fadeInUp {
+            0% { opacity: 0; transform: translateY(30px); }
+            100% { opacity: 0.9; transform: translateY(0); }
+        }
+
+     nav {
+
+            display: flex; 
+            text-align: center;
+            justify-content: center; 
+            background-color: #003366; 
+           
+        }
+
+    nav a {
+      color: white;
+      padding: 0.8em 1.5em;
+      text-decoration: none;
+      text-transform: uppercase;
+      font-size: 0.9em;
+      transition: background-color 0.3s;
+    }
+
+    nav a:hover {
+      background-color: #0066cc;
+    }
+
+    .container {
+      width: 80%;
+      margin: auto;
+      overflow: hidden;
+      padding: 20px 0;
+    }
+
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 1em 0;
+      margin-top: 20px;
+    }
+
+    
+    h2 {
+      color: #004d99;
+      border-bottom: 3px solid #ff9900;
+      padding-bottom: 10px;
+      margin-bottom: 30px;
+    }
+
+    .highlight-box {
+      background-color: #fff8e1;
+      border: 1px solid #ffcc00;
+      padding: 15px;
+      margin: 20px 0;
+      border-radius: 6px;
+    }
+
+    .service-item {
+      background: white;
+      margin-bottom: 25px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+      border-left: 5px solid #004d99;
+      overflow: hidden;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .service-item:hover {
+      transform: scale(1.02);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    .service-image {
+      flex: 1 1 250px;
+      max-width: 300px;
+      overflow: hidden;
+    }
+
+    .service-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+
+    .service-item:hover .service-image img {
+      transform: scale(1.08);
+    }
+
+    .service-content-wrap {
+      flex: 2 1 400px;
+      padding: 20px;
+    }
+
+    .service-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #e6f0ff;
+      padding: 15px 20px;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .service-header h3 {
+      margin: 0;
+      color: #004d99;
+      font-size: 1.2em;
+    }
+
+    .service-header span {
+      font-size: 1.5em;
+      color: #ff9900;
+    }
+
+    .service-content {
+      padding: 15px 0 0 0;
+    }
+
+    .service-content ul {
+      list-style: disc;
+      padding-left: 20px;
+    }
+
+    .service-content li {
+      margin-bottom: 8px;
+    }
+
+    .service-content a {
+      color: #ff9900;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>City Central Library</h1>
+    <p>Your Gateway to Knowledge and Community</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="catalog.html">Catalog</a>
+    <a href="events.html">Events</a>
+    <a href="services.html" class="active">Services</a>
+    <a href="contact.html">Contact Us</a>
+  </nav>
+
+  <div class="container">
+    <h2>Library Services & Resources</h2>
+
+    <div class="highlight-box">
+      <strong>New Service Alert!</strong> We now offer free 3D printing for all registered cardholders. 
+      <a href="#">Click here for details and submission guidelines.</a>
+    </div>
+
+  
+    <div class="service-item">
+      <div class="service-image">
+        <img src="image/Technology and Digital Access.webp" alt="Technology and Digital Access">
+      </div>
+      <div class="service-content-wrap">
+        <div class="service-header">
+          <h3>Technology & Digital Access 💻</h3>
+          <span>&#x25BC;</span>
+        </div>
+        <div class="service-content">
+          <p>We provide various technology resources to help you connect and learn.</p>
+          <ul>
+            <li><strong>Public Computers:</strong> Free desktop use with internet and Office (60 min/session)</li>
+            <li><strong>Wi-Fi Access:</strong> Free high-speed Wi-Fi — Network: <code>CityLibrary_Guest</code></li>
+            <li><strong>Printing & Scanning:</strong> B/W $0.15 | Color $0.50 | Scanning Free</li>
+            <li><strong>Digital Collections:</strong> Free eBooks via <a href="#">Libby App</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+  
+    <div class="service-item">
+      <div class="service-image">
+        <img src="image/Research and Learning Resources.webp" alt="Research and Learning Resources">
+      </div>
+      <div class="service-content-wrap">
+        <div class="service-header">
+          <h3>Research & Learning Resources 📚</h3>
+          <span>&#x25BC;</span>
+        </div>
+        <div class="service-content">
+          <p>Expert help and specialized materials for students and lifelong learners.</p>
+          <ul>
+            <li><strong>Reference Librarians:</strong> Book a one-on-one session <a href="#">here</a>.</li>
+            <li><strong>Online Databases:</strong> Free access to JSTOR, Ancestry.com & more.</li>
+            <li><strong>Interlibrary Loan:</strong> Borrow from other libraries nationwide.</li>
+            <li><strong>Test Proctoring:</strong> Available by appointment.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+  
+    <div class="service-item">
+      <div class="service-image">
+        <img src="image/Community and Meeting Spaces.png" alt="Community and Meeting Spaces">
+      </div>
+      <div class="service-content-wrap">
+        <div class="service-header">
+          <h3>Community & Meeting Spaces 🤝</h3>
+          <span>&#x25BC;</span>
+        </div>
+        <div class="service-content">
+          <p>Spaces for studying, meeting, and community engagement.</p>
+          <ul>
+            <li><strong>Study Rooms:</strong> Private rooms for 1–4 people (book in advance)</li>
+            <li><strong>Meeting Rooms:</strong> For groups and nonprofits — requires agreement</li>
+            <li><strong>Quiet Zones:</strong> Silent work areas on the 2nd floor</li>
+            <li><strong>Local History Archive:</strong> Explore rare books, maps & city documents</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jotfor.ms/agent/embedjs/0199cd04d688731eac60cd52dce870702a88/embed.js"></script>
+  </div>
+
+  <footer>
+    <p>&copy; City Central Library | Shah Alam | (555) 123-4567</p>
+  </footer>
+
+</body>
+</html>
